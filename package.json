@@ -1,0 +1,14 @@
+{
+  "name": "website-screenshotter",
+  "version": "1.0.0",
+  "description": "Capture before/after screenshots for website case studies",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0",
+    "prompts": "^2.4.2",
+    "sharp": "^0.33.5"
+  }
+}
